@@ -141,7 +141,47 @@ function setupBackToTop() {
     });
 }
 
+function setupProjectModal() {
+    const modal = document.getElementById("project-modal");
+    const closeBtn = document.getElementById("modal-close");
+    const detailBtns = document.querySelectorAll(".btn-detail");
 
+    const modalTitle = document.getElementById("modal-title");
+    const modalProblem = document.getElementById("modal-problem");
+    const modalFeatures = document.getElementById("modal-features");
+    const modalContribution = document.getElementById("modal-contribution");
+    const modalChallenges = document.getElementById("modal-challenges");
+    const modalLessons = document.getElementById("modal-lessons");
+
+    detailBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+            const projectId = btn.getAttribute("data-project-id");
+            const detailSource = document.getElementById("detail-" + projectId);
+            const projectCard = btn.closest(".project-card");
+
+            if (!detailSource || !projectCard) return;
+
+            modalTitle.textContent = projectCard.querySelector("h3").textContent;
+            modalProblem.textContent = detailSource.querySelector('[data-field="problem"]').textContent;
+            modalFeatures.textContent = detailSource.querySelector('[data-field="features"]').textContent;
+            modalContribution.textContent = detailSource.querySelector('[data-field="contribution"]').textContent;
+            modalChallenges.textContent = detailSource.querySelector('[data-field="challenges"]').textContent;
+            modalLessons.textContent = detailSource.querySelector('[data-field="lessons"]').textContent;
+
+            modal.showModal();
+        });
+    });
+
+    closeBtn.addEventListener("click", function () {
+        modal.close();
+    });
+
+    modal.addEventListener("click", function (event) {
+        if (event.target === modal) {
+            modal.close();
+        }
+    });
+}
 
 
 
@@ -151,3 +191,4 @@ setupTheme();
 setupFilter();
 setupForm();
 setupBackToTop();
+setupProjectModal();
