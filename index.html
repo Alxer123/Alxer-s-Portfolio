@@ -2,449 +2,438 @@
 <html lang="vi">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Portfolio cá nhân giới thiệu thông tin, kỹ năng chuyên môn, dự án đã thực hiện và thông tin liên hệ.">
-  <title>Portfolio Cá Nhân | Họ Và Tên</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Cá Nhân | Phạm Nguyên Đức</title>
+    <link rel="stylesheet" href="DeTaiCuoiKy_FINAL_2.css">
 </head>
 
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#trang-chu" class="logo">Họ Và Tên</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <span>Phạm Nguyên Đức</span>
 
-      <button type="button" id="menu-toggle" class="menu-toggle" aria-controls="main-nav" aria-expanded="false"
-        aria-label="Mở hoặc đóng menu điều hướng">
-        Menu
-      </button>
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#trang-chu">Trang chủ</a></li>
+                    <li><a href="#gioi-thieu">Giới thiệu</a></li>
+                    <li><a href="#ky-nang">Kỹ năng</a></li>
+                    <li><a href="#du-an">Dự án</a></li>
+                    <li><a href="#lien-he">Liên hệ</a></li>
+                </ul>
+            </nav>
 
-      <nav id="main-nav" class="main-nav" aria-label="Điều hướng chính">
-        <ul class="nav-list">
-          <li><a href="#trang-chu">Trang chủ</a></li>
-          <li><a href="#gioi-thieu">Giới thiệu</a></li>
-          <li><a href="#ky-nang">Kỹ năng</a></li>
-          <li><a href="#du-an">Dự án</a></li>
-          <li><a href="#lien-he">Liên hệ</a></li>
-        </ul>
-      </nav>
-
-      <div class="header-actions">
-        <a href="example-cv.pdf" download class="btn btn-outline">Tải CV</a>
-        <button type="button" id="theme-toggle" class="btn btn-icon" aria-label="Chuyển đổi giao diện sáng và tối">
-          Giao diện
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <section id="trang-chu" class="hero-section">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <p class="hero-greeting">Xin chào, tôi là</p>
-          <h1 class="hero-title">Nguyễn Văn A</h1>
-          <p class="hero-role">Sinh viên Công nghệ thông tin — Định hướng Frontend Developer</p>
-          <p class="hero-description">
-            Tôi là sinh viên ngành Công nghệ thông tin với định hướng phát triển giao diện web hiện đại, tối ưu trải
-            nghiệm người dùng và đảm bảo chuẩn truy cập. Tôi yêu thích việc biến các ý tưởng thiết kế thành sản phẩm
-            thực tế bằng HTML, CSS và JavaScript thuần.
-          </p>
-          <div class="hero-actions">
-            <a href="#du-an" class="btn btn-primary">Xem dự án</a>
-            <a href="#lien-he" class="btn btn-secondary">Liên hệ</a>
-          </div>
+            <div class="header-actions">
+                <a href="file/CV-Pham-Nguyen-Duc.pdf" download class="btn btn-outline">Tải CV</a>
+                <button type="button" id="theme-toggle" class="btn btn-outline">Giao diện</button>
+                <button type="button" id="menu-toggle" class="btn btn-outline menu-toggle">Menu</button>
+            </div>
         </div>
+    </header>
 
-        <div class="hero-media">
-          <img src="img/3x4.jpg" alt="Ảnh đại diện của Nguyễn Văn A" width="360" height="360">
-        </div>
-      </div>
-    </section>
+    <main>
+        <section id="trang-chu" class="odd-section">
+            <div class="container home-area">
+                <div class="home-content">
+                    <p>Xin chào, mình là</p>
+                    <h1>Phạm Nguyên Đức</h1>
+                    <p>Sinh viên Trường Đại học Sư phạm Kỹ thuật</p>
+                    <p>Mình là sinh viên ngành Công nghệ thông tin với dự định theo hướng lập trình ứng dụng và an toàn
+                        thông tin. Mình yêu thích việc xây dựng nền tảng cũng như tìm hiểu sâu về cấu trúc kỹ thuật của
+                        các ứng dụng</p>
 
-    <section id="gioi-thieu" class="about-section">
-      <div class="container">
-        <h2 class="section-title">Giới thiệu bản thân</h2>
-
-        <div class="about-content">
-          <p class="about-bio">
-            Hiện tại, tôi đang theo học chuyên ngành Công nghệ thông tin, nơi tôi được trang bị nền tảng vững chắc về tư
-            duy lập trình, cấu trúc dữ liệu, giải thuật và phát triển ứng dụng web. Trong quá trình học tập, tôi đặc
-            biệt yêu thích lĩnh vực lập trình Frontend và thiết kế giao diện người dùng vì sự kết hợp hài hòa giữa tư
-            duy logic và tính thẩm mỹ. Tôi luôn chú trọng việc viết mã nguồn sạch, có cấu trúc ngữ nghĩa rõ ràng và tối
-            ưu khả năng hiển thị trên nhiều kích thước màn hình khác nhau. Bên cạnh kiến thức trên giảng đường, tôi
-            thường xuyên tự tìm hiểu thêm về các tiêu chuẩn web hiện đại, thực hành xây dựng các dự án nhỏ để rèn luyện
-            kỹ năng giải quyết vấn đề.
-          </p>
-
-          <div class="about-details">
-            <article class="about-card">
-              <h3>Thông tin học vấn</h3>
-              <ul>
-                <li><strong>Trường:</strong> Trường Đại học Công nghệ Thông tin (Ví dụ)</li>
-                <li><strong>Ngành học:</strong> Công nghệ thông tin</li>
-                <li><strong>Thời gian học:</strong> 2024 – 2028</li>
-              </ul>
-            </article>
-
-            <article class="about-card">
-              <h3>Điểm mạnh &amp; Giá trị cá nhân</h3>
-              <ul>
-                <li><strong>Tư duy có cấu trúc:</strong> Biết cách chia nhỏ bài toán, tổ chức mã nguồn rõ ràng và dễ bảo
-                  trì.</li>
-                <li><strong>Tinh thần tự học và chủ động:</strong> Nhanh chóng tiếp cận tài liệu kỹ thuật mới và chủ
-                  động tìm giải pháp khi gặp lỗi.</li>
-                <li><strong>Cẩn thận trong chi tiết:</strong> Chú trọng tính nhất quán về giao diện, khoảng cách và trải
-                  nghiệm người dùng.</li>
-              </ul>
-            </article>
-
-            <article class="about-card">
-              <h3>Mục tiêu nghề nghiệp ngắn hạn</h3>
-              <p>
-                Hoàn thiện vững chắc nền tảng HTML5, CSS3, JavaScript thuần và hoàn thành tốt các đồ án học phần, hướng
-                tới vị trí thực tập sinh Frontend Developer để tích lũy kinh nghiệm làm việc trong môi trường thực tế.
-              </p>
-              <a href="example-cv.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Mở / Tải CV
-                (PDF)</a>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="ky-nang" class="skills-section">
-      <div class="container">
-        <h2 class="section-title">Kỹ năng</h2>
-        <p class="section-note">Lưu ý: Các thanh mức độ dưới đây thể hiện mức tự đánh giá dựa trên quá trình học tập và
-          thực hành cá nhân.</p>
-
-        <div class="skills-grid">
-          <div class="skill-group">
-            <h3>Kỹ năng chuyên môn</h3>
-            <ul class="skill-list">
-              <li class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">HTML5</span>
-                  <span class="skill-level">85% (Mức tự đánh giá)</span>
+                    <div class="home-actions">
+                        <a href="#du-an" class="btn btn-primary">Xem dự án</a>
+                        <a href="#lien-he" class="btn btn-secondary">Liên hệ</a>
+                    </div>
                 </div>
-                <progress value="85" max="100">85%</progress>
-                <p class="skill-evidence">Xây dựng cấu trúc trang web chuẩn ngữ nghĩa, tối ưu khả năng truy cập và biểu
-                  mẫu.</p>
-              </li>
 
-              <li class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">CSS3</span>
-                  <span class="skill-level">80% (Mức tự đánh giá)</span>
+                <div class="home-media">
+                    <img src="img/3x4.jpg" alt="Ảnh 3x4">
                 </div>
-                <progress value="80" max="100">80%</progress>
-                <p class="skill-evidence">Thành thạo Flexbox, Grid, biến CSS và thiết kế giao diện đáp ứng (Responsive).
-                </p>
-              </li>
+            </div>
+        </section>
 
-              <li class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">JavaScript (ES6+)</span>
-                  <span class="skill-level">75% (Mức tự đánh giá)</span>
-                </div>
-                <progress value="75" max="100">75%</progress>
-                <p class="skill-evidence">Thao tác DOM, xử lý sự kiện, kiểm tra dữ liệu biểu mẫu và lưu trữ với
-                  localStorage.</p>
-              </li>
+        <section id="gioi-thieu" class="even-section">
+            <div class="container">
+                <h2 class="section-title">Giới thiệu về bản thân</h2>
 
-              <li class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">Git &amp; GitHub</span>
-                  <span class="skill-level">70% (Mức tự đánh giá)</span>
+                <div class="about-content">
+                    <p>Hiện tại, mình đang theo học chuyên ngành Công nghệ thông tin, nơi mình được trang bị nền tảng
+                        vững chắc về tư duy lập trình, cấu trúc dữ liệu, và ứng dụng. Trong quá trình học tập, mình đặc
+                        biệt yêu thích lĩnh vực lập trình ứng dụng và an toàn không gian số. Tôi
+                        thường xuyên tự tìm hiểu thêm về các công nghệ phần mềm mới nhất hiện nay, thực hiện nên các dự
+                        án nhỏ để rèn luyện kỹ năng</p>
                 </div>
-                <progress value="70" max="100">70%</progress>
-                <p class="skill-evidence">Quản lý phiên bản mã nguồn, làm việc với nhánh và lưu trữ dự án cá nhân.</p>
-              </li>
-            </ul>
-          </div>
 
-          <div class="skill-group">
-            <h3>Kỹ năng bổ trợ</h3>
-            <ul class="skill-list">
-              <li class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">Làm việc nhóm</span>
-                  <span class="skill-level">85% (Mức tự đánh giá)</span>
-                </div>
-                <progress value="85" max="100">85%</progress>
-                <p class="skill-evidence">Phân chia công việc, trao đổi tiến độ và phối hợp hoàn thành các bài tập lớn
-                  theo nhóm.</p>
-              </li>
+                <div class="about-detail">
+                    <article class="about-card">
+                        <h3>Thông tin học vấn</h3>
+                        <ul>
+                            <li><strong>Trường:</strong> Trường Đại học Sư phạm Kỹ thuật - Đại học Đà Nẵng</li>
+                            <li><strong>Ngành học:</strong> Công nghệ thông tin</li>
+                            <li><strong>Thời gian học:</strong> 2024 – 2028</li>
+                        </ul>
+                    </article>
 
-              <li class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">Thuyết trình</span>
-                  <span class="skill-level">75% (Mức tự đánh giá)</span>
-                </div>
-                <progress value="75" max="100">75%</progress>
-                <p class="skill-evidence">Trình bày ý tưởng, cấu trúc sản phẩm và phản biện trước giảng viên cùng lớp
-                  học.</p>
-              </li>
+                    <article class="about-card">
+                        <h3>Điểm mạnh &amp; Giá trị cá nhân</h3>
+                        <ul>
+                            <li><strong>Tư duy có cấu trúc:</strong> Biết cách chia nhỏ bài toán, tổ chức mã nguồn rõ
+                                ràng và dễ bảo trì.</li>
+                            <li><strong>Tinh thần tự học và chủ động:</strong> Nhanh chóng tiếp cận tài liệu kỹ thuật
+                                mới và chủ động tìm giải pháp khi gặp lỗi.</li>
+                            <li><strong>Cẩn thận trong chi tiết:</strong> Chú trọng tính nhất quán về giao diện, khoảng
+                                cách và trải nghiệm người dùng.</li>
+                        </ul>
+                    </article>
 
-              <li class="skill-item">
-                <div class="skill-header">
-                  <span class="skill-name">Quản lý thời gian</span>
-                  <span class="skill-level">80% (Mức tự đánh giá)</span>
+                    <article class="about-card">
+                        <h3>Mục tiêu nghề nghiệp ngắn hạn</h3>
+                        <p>
+                            Hoàn thiện vững chắc nền tảng HTML5, CSS3, JavaScript thuần và hoàn thành tốt các đồ án học
+                            phần, hướng tới vị trí thực tập sinh Frontend Developer để tích lũy kinh nghiệm làm việc
+                            trong
+                            môi trường thực tế.
+                        </p>
+                        <a href="file/CV-Pham-Nguyen-Duc.pdf" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-primary">Mở
+                            Tải CV (PDF)</a>
+                    </article>
                 </div>
-                <progress value="80" max="100">80%</progress>
-                <p class="skill-evidence">Lập kế hoạch học tập, cân đối giữa lịch học trên trường và thời gian tự luyện
-                  tập lập trình.</p>
-              </li>
-            </ul>
-          </div>
+            </div>
+        </section>
+
+        <section id="ky-nang" class="odd-section">
+            <div class="container">
+                <h2 class="section-title">Kỹ năng</h2>
+                <p class="section-note">Lưu ý: Các thanh mức độ dưới đây thể hiện mức tự đánh giá dựa trên quá trình học
+                    tập và thực hành cá nhân.</p>
+
+                <div class="skills-grid">
+                    <div class="skills-group">
+                        <h3>Kỹ năng chuyên môn</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Lập trình C++</span>
+                                    <span class="skill-level">75% (Mức tự đánh giá)</span>
+                                </div>
+                                <progress value="75" max="100">75%</progress>
+                                <p class="skill-desc">Nắm vững lập trình hướng đối tượng (OOP), quản lý bộ nhớ (con trỏ,
+                                    tham chiếu, Smart Pointers) và thư viện chuẩn (STL). Có tư duy tốt về cấu trúc dữ
+                                    liệu và giải thuật, tối ưu hóa hiệu năng chương trình.</p>
+                            </li>
+
+                            <li class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Cơ sở dữ liệu</span>
+                                    <span class="skill-level">70% (Mức tự đánh giá)</span>
+                                </div>
+                                <progress value="70" max="100">70%</progress>
+                                <p class="skill-desc">Thiết kế, truy vấn và tối ưu cơ sở dữ liệu quan hệ/phi quan hệ.
+                                    Thành thạo SQL, chuẩn hóa dữ liệu, đảm bảo tính toàn vẹn và hiệu năng truy vấn cho
+                                    ứng dụng hoặc báo cáo.</p>
+                            </li>
+
+                            <li class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Mạng máy tính</span>
+                                    <span class="skill-level">80% (Mức tự đánh giá)</span>
+                                </div>
+                                <progress value="80" max="100">80%</progress>
+                                <p class="skill-desc">Nắm vững cấu hình mạng cơ bản, khắc phục sự cố phần cứng/phần mềm,
+                                    quản trị hệ thống, làm việc với SQL/Git hoặc các công cụ chuyên ngành gắn với dự án
+                                    thực tế.</p>
+                            </li>
+
+                            <li class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Git &amp; GitHub</span>
+                                    <span class="skill-level">70% (Mức tự đánh giá)</span>
+                                </div>
+                                <progress value="70" max="100">70%</progress>
+                                <p class="skill-desc">Quản lý phiên bản mã nguồn, làm việc với nhánh và lưu trữ dự
+                                    án cá nhân.</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="skills-group">
+                        <h3>Kỹ năng mềm</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Làm việc nhóm</span>
+                                    <span class="skill-level">85% (Mức tự đánh giá)</span>
+                                </div>
+                                <progress value="85" max="100">85%</progress>
+                                <p class="skill-desc">Phân chia công việc, trao đổi tiến độ và phối hợp hoàn thành
+                                    các bài tập lớn theo nhóm.</p>
+                            </li>
+
+                            <li class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Thuyết trình</span>
+                                    <span class="skill-level">75% (Mức tự đánh giá)</span>
+                                </div>
+                                <progress value="75" max="100">75%</progress>
+                                <p class="skill-desc">Trình bày ý tưởng, cấu trúc sản phẩm và phản biện trước giảng
+                                    viên cùng lớp học.</p>
+                            </li>
+
+                            <li class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Quản lý thời gian</span>
+                                    <span class="skill-level">80% (Mức tự đánh giá)</span>
+                                </div>
+                                <progress value="80" max="100">80%</progress>
+                                <p class="skill-desc">Lập kế hoạch học tập, cân đối giữa lịch học trên trường và
+                                    thời gian tự luyện tập lập trình.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="du-an" class="even-section">
+            <div class="container">
+                <h2 class="section-title">Dự án cá nhân</h2>
+
+                <div class="projects-filter">
+                    <button type="button" class="filter-btn active">Tất cả</button>
+                    <button type="button" class="filter-btn">Website</button>
+                    <button type="button" class="filter-btn">Application</button>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <img src="" alt="Ảnh minh họa dự án Website Portfolio cá nhân" width="400" height="240">
+
+                        <div class="project-body">
+                            <span class="project-category">Website</span>
+                            <h3>Website Portfolio cá nhân</h3>
+                            <p class="project-goal">test 1</p>
+                            <p class="project-tech">test 1</p>
+                            <p class="project-role">test 1</p>
+
+                            <div class="project-links">
+                                <a href="https://github.com/Alxer123" target="_blank" rel="noopener noreferrer">Mã
+                                    nguồn</a>
+                                <button type="button" class="btn btn-detail" data-project-id="project-1">Xem chi
+                                    tiết</button>
+                            </div>
+                        </div>
+
+                        <div class="project-detail-source" id="detail-project-1" hidden>
+                            <p data-field="problem">Cần một trang web tập trung để giới thiệu thông tin cá nhân, kỹ năng
+                                chuyên môn và tổng hợp các dự án học tập trực quan trên nhiều thiết bị.</p>
+                            <p data-field="features">Điều hướng mượt theo khu vực, menu thu gọn trên điện thoại, bộ lọc
+                                dự án theo nhóm, hộp thoại xem chi tiết dự án, chuyển giao diện sáng/tối và kiểm tra hợp
+                                lệ biểu mẫu liên hệ.</p>
+                            <p data-field="contribution">Tự thiết kế bố cục khung dây, viết toàn bộ mã HTML chuẩn ngữ
+                                nghĩa, xây dựng CSS Responsive và lập trình các tương tác bằng JavaScript thuần.</p>
+                            <p data-field="challenges">Đảm bảo thanh điều hướng cố định không che mất tiêu đề các mục
+                                khi cuộn trang và giữ bố cục ổn định từ màn hình điện thoại đến máy tính; đã xử lý bằng
+                                scroll-margin-top kết hợp Flexbox và CSS Grid.</p>
+                            <p data-field="lessons">Nắm vững cách tổ chức mã nguồn tách biệt HTML - CSS - JS không phụ
+                                thuộc thư viện ngoài và hiểu rõ cơ chế thao tác DOM.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img src="" alt="Ảnh minh họa dự án Website Quản lý thư viện" width="400" height="240">
+
+                        <div class="project-body">
+                            <span class="project-category">Website</span>
+                            <h3>Website Quản lý thư viện</h3>
+                            <p class="project-goal">test 2</p>
+                            <p class="project-tech">test 2</p>
+                            <p class="project-role">test 2</p>
+
+                            <div class="project-links">
+                                <a href="https://github.com/Alxer123" target="_blank" rel="noopener noreferrer">Mã
+                                    nguồn</a>
+                                <button type="button" class="btn btn-detail" data-project-id="project-2">Xem chi
+                                    tiết</button>
+                            </div>
+                        </div>
+
+                        <div class="project-detail-source" id="detail-project-2" hidden>
+                            <p data-field="problem">Việc tra cứu đầu sách và theo dõi phiếu mượn trả thủ công gây mất
+                                thời gian và dễ sai sót thông tin.</p>
+                            <p data-field="features">Tìm kiếm và lọc sách theo tên, tác giả, thể loại; quản lý thông tin
+                                độc giả và theo dõi lịch sử mượn trả.</p>
+                            <p data-field="contribution">Xây dựng giao diện tra cứu phía người dùng và thiết kế cấu trúc
+                                cơ sở dữ liệu quan hệ.</p>
+                            <p data-field="challenges">Truy vấn tìm kiếm kết hợp nhiều điều kiện dễ bị chậm; đã chuẩn
+                                hóa bảng dữ liệu và tối ưu câu lệnh SQL.</p>
+                            <p data-field="lessons">Hiểu rõ quy trình phân tích bài toán thực tế, chuẩn hóa cơ sở dữ
+                                liệu và tổ chức luồng dữ liệu cho ứng dụng web.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img src="" alt="Ảnh minh họa ứng dụng Quản lý chi tiêu" width="400" height="240">
+
+                        <div class="project-body">
+                            <span class="project-category">Application</span>
+                            <h3>Ứng dụng Quản lý chi tiêu</h3>
+                            <p class="project-goal">test 3</p>
+                            <p class="project-tech">test 3</p>
+                            <p class="project-role">test 3</p>
+
+                            <div class="project-links">
+                                <a href="https://github.com/Alxer123" target="_blank" rel="noopener noreferrer">Mã
+                                    nguồn</a>
+                                <button type="button" class="btn btn-detail" data-project-id="project-3">Xem chi
+                                    tiết</button>
+                            </div>
+                        </div>
+
+                        <div class="project-detail-source" id="detail-project-3" hidden>
+                            <p data-field="problem">Sinh viên khó kiểm soát các khoản chi tiêu nhỏ lẻ hằng ngày dẫn đến
+                                vượt ngân sách dự kiến cuối tháng.</p>
+                            <p data-field="features">Thêm, sửa, xóa và phân loại các khoản thu chi theo danh mục; thống
+                                kê tổng thu, tổng chi và số dư còn lại theo tháng.</p>
+                            <p data-field="contribution">Phân tích yêu cầu, tổ chức các lớp đối tượng quản lý giao dịch
+                                và xử lý lưu trữ tệp tin cục bộ.</p>
+                            <p data-field="challenges">Dữ liệu dễ bị lỗi định dạng khi nhập sai kiểu dữ liệu; đã bổ sung
+                                hàm kiểm tra đầu vào trước khi lưu.</p>
+                            <p data-field="lessons">Rèn luyện tư duy lập trình hướng đối tượng (OOP), quản lý bộ nhớ và
+                                kỹ năng bắt lỗi đầu vào trong C++.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="odd-section">
+            <div class="container">
+                <h2 class="section-title">Học vấn, kinh nghiệm và hoạt động</h2>
+
+                <div class="timeline-list">
+                    <article class="timeline-item">
+                        <span class="timeline-date">2026 - Hiện tại</span>
+                        <h3>Thực hiện các dự án riêng</h3>
+                        <p class="timeline-org">GitHub</p>
+                        <p>Thực hiện các dự án riêng nhằm nâng cao kỹ năng, kiến thức</p>
+                    </article>
+
+                    <article class="timeline-item">
+                        <span class="timeline-date">2025 - 2029</span>
+                        <h3>Sinh viên ngành Công nghệ thông tin</h3>
+                        <p class="timeline-org">Trường Đại học Sư phạm Kỹ thuật - Đại học Đà Nẵng</p>
+                        <p>Hoàn thành các học phần nền tảng gồm Nhập môn Lập trình, Cấu trúc dữ liệu &amp; Giải thuật,
+                            Cơ sở dữ liệu và Mạng máy tính.</p>
+                    </article>
+
+                    <article class="timeline-item">
+                        <span class="timeline-date">2024 - 2025</span>
+                        <h3>Thành viên Câu lạc bộ Kỹ năng mềm</h3>
+                        <p class="timeline-org">Câu lạc bộ Kỹ năng mềm</p>
+                        <p>Tham gia các buổi meeting, giao lưu và trao đổi kinh nghiệm. Rèn luyện các kỹ năng mềm cần
+                            thiết cho cuộc sống</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="lien-he" class="even-section">
+            <div class="container">
+                <h2 class="section-title">Liên hệ</h2>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <p>Nếu bạn có trao đổi về học tập, dự án hoặc cơ hội thực tập, vui lòng liên hệ trực tiếp qua
+                            email hoặc biểu mẫu bên cạnh.</p>
+                        <ul class="contact-links">
+                            <li>
+                                <strong>Email:</strong>
+                                <a href="mailto:alxerjunior1211@email.com">alxerjunior1211@email.com</a>
+                            </li>
+                            <li>
+                                <strong>GitHub:</strong>
+                                <a href="https://github.com/Alxer123" target="_blank"
+                                    rel="noopener noreferrer">github.com/Alxer123</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <form action="" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="full-name">Họ tên</label>
+                            <input type="text" id="full-name" name="fullName" required>
+                            <span class="error-message" id="name-error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Chủ đề</label>
+                            <input type="text" id="subject" name="subject" required>
+                            <span class="error-message" id="subject-error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Nội dung</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="error-message" id="message-error"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Gửi thông tin</button>
+                        <p class="form-status" id="form-status"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-info">
+                <p>2026 Phạm Nguyên Đức</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="https://github.com/Alxer123" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <button type="button" id="back-to-top" class="btn btn-outline">Về đầu trang</button>
+            </div>
         </div>
-      </div>
-    </section>
+    </footer>
 
-    <section id="du-an" class="projects-section">
-      <div class="container">
-        <h2 class="section-title">Dự án cá nhân</h2>
+    <dialog id="project-modal" class="project-modal" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Chi tiết dự án</h3>
+                <button type="button" id="modal-close" class="btn btn-outline"
+                    aria-label="Đóng hộp thoại chi tiết dự án">Đóng</button>
+            </div>
+            <div class="modal-body">
+                <h4>Bài toán cần giải quyết</h4>
+                <p id="modal-problem"></p>
 
-        <div class="project-filters" role="group" aria-label="Lọc dự án theo nhóm">
-          <button type="button" class="filter-btn active" data-filter="all">Tất cả</button>
-          <button type="button" class="filter-btn" data-filter="website">Website</button>
-          <button type="button" class="filter-btn" data-filter="application">Application</button>
+                <h4>Các chức năng chính</h4>
+                <p id="modal-features"></p>
+
+                <h4>Đóng góp cá nhân</h4>
+                <p id="modal-contribution"></p>
+
+                <h4>Khó khăn và cách xử lý</h4>
+                <p id="modal-challenges"></p>
+
+                <h4>Kết quả hoặc bài học rút ra</h4>
+                <p id="modal-lessons"></p>
+            </div>
         </div>
+    </dialog>
 
-        <div class="projects-grid">
-          <article class="project-card" data-category="website">
-            <img src="example-project-1.jpg" alt="Ảnh minh họa dự án Website Portfolio Cá Nhân" width="400"
-              height="240">
-            <div class="project-body">
-              <span class="project-category">Website</span>
-              <h3>Website Portfolio Cá Nhân</h3>
-              <p class="project-goal">Xây dựng trang web giới thiệu năng lực cá nhân, kỹ năng và trưng bày các sản phẩm
-                học tập.</p>
-              <p class="project-tech"><strong>Công nghệ:</strong> HTML5, CSS3, JavaScript thuần</p>
-              <p class="project-role"><strong>Vai trò &amp; Nguồn gốc:</strong> Cá nhân thực hiện toàn bộ (Đồ án cuối kỳ
-                môn Thiết kế Web — Hoàn thiện 100%).</p>
-              <div class="project-links">
-                <a href="https://github.com/example/portfolio" target="_blank" rel="noopener noreferrer">Mã nguồn</a>
-                <button type="button" class="btn btn-detail" data-project-id="project-1">Xem chi tiết</button>
-              </div>
-            </div>
-            <div class="project-detail-source" id="detail-project-1" hidden>
-              <p data-field="problem">Cần một không gian trực tuyến tập trung để tổng hợp thông tin cá nhân, kỹ năng và
-                các bài tập lớn một cách chuyên nghiệp thay vì chỉ gửi tệp văn bản rời rạc.</p>
-              <p data-field="features">Điều hướng mượt theo khu vực, menu thu gọn trên di động, bộ lọc dự án theo danh
-                mục, hộp thoại xem chi tiết dự án, chuyển đổi giao diện sáng/tối và kiểm tra hợp lệ biểu mẫu liên hệ.
-              </p>
-              <p data-field="contribution">Tự lên bố cục khung dây (wireframe), viết toàn bộ mã HTML chuẩn ngữ nghĩa,
-                xây dựng hệ thống lưới CSS Responsive và lập trình các tương tác bằng JavaScript thuần.</p>
-              <p data-field="challenges">Khó khăn lớn nhất là đảm bảo thanh điều hướng cố định không che mất tiêu đề các
-                mục khi cuộn trang và tối ưu hiển thị trên cả màn hình 390px lẫn 1280px. Cách xử lý là sử dụng thuộc
-                tính scroll-margin-top kết hợp CSS Grid và Flexbox linh hoạt.</p>
-              <p data-field="lessons">Nắm vững cách tổ chức mã nguồn không phụ thuộc thư viện ngoài, hiểu sâu cơ chế
-                quản lý sự kiện DOM và tầm quan trọng của khả năng truy cập (Accessibility).</p>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="application">
-            <img src="example-project-2.jpg" alt="Ảnh minh họa ứng dụng Quản Lý Công Việc Sinh Viên" width="400"
-              height="240">
-            <div class="project-body">
-              <span class="project-category">Application</span>
-              <h3>Ứng Dụng Quản Lý Công Việc Sinh Viên</h3>
-              <p class="project-goal">Hỗ trợ sinh viên theo dõi lịch học, hạn nộp bài tập và phân loại mức độ ưu tiên
-                công việc hằng ngày.</p>
-              <p class="project-tech"><strong>Công nghệ:</strong> HTML5, CSS3, JavaScript, LocalStorage</p>
-              <p class="project-role"><strong>Vai trò &amp; Nguồn gốc:</strong> Cá nhân thực hiện toàn bộ (Dự án tự
-                luyện tập — Hoàn thiện 90%).</p>
-              <div class="project-links">
-                <a href="https://github.com/example/task-manager" target="_blank" rel="noopener noreferrer">Mã nguồn</a>
-                <button type="button" class="btn btn-detail" data-project-id="project-2">Xem chi tiết</button>
-              </div>
-            </div>
-            <div class="project-detail-source" id="detail-project-2" hidden>
-              <p data-field="problem">Sinh viên thường dễ quên hạn nộp bài tập giữa nhiều môn học khác nhau khi ghi chép
-                thủ công rời rạc.</p>
-              <p data-field="features">Thêm, sửa, xóa công việc; đánh dấu trạng thái hoàn thành; lọc theo trạng thái và
-                lưu trữ dữ liệu cục bộ trên trình duyệt.</p>
-              <p data-field="contribution">Thiết kế giao diện danh sách thẻ trực quan và viết logic xử lý mảng dữ liệu,
-                đồng bộ trạng thái với LocalStorage.</p>
-              <p data-field="challenges">Gặp lỗi mất dữ liệu khi tải lại trang hoặc trùng lặp mã định danh khi xóa phần
-                tử. Đã khắc phục bằng cách tạo ID theo dấu thời gian và chuẩn hóa hàm cập nhật LocalStorage.</p>
-              <p data-field="lessons">Hiểu rõ cách quản lý trạng thái ứng dụng ở phía client và cách tách biệt phần xử
-                lý dữ liệu với phần hiển thị giao diện.</p>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="website">
-            <img src="example-project-3.jpg" alt="Ảnh minh họa trang web Giới Thiệu Sự Kiện Câu Lạc Bộ" width="400"
-              height="240">
-            <div class="project-body">
-              <span class="project-category">Website</span>
-              <h3>Trang Giới Thiệu Sự Kiện Câu Lạc Bộ</h3>
-              <p class="project-goal">Cung cấp thông tin lịch trình, diễn giả và cổng đăng ký tham gia hội thảo công
-                nghệ dành cho sinh viên.</p>
-              <p class="project-tech"><strong>Công nghệ:</strong> HTML5, CSS3, JavaScript</p>
-              <p class="project-role"><strong>Vai trò &amp; Nguồn gốc:</strong> Phụ trách giao diện trang chủ và biểu
-                mẫu đăng ký (Bài tập nhóm học phần — Hoàn thiện 85%).</p>
-              <div class="project-links">
-                <a href="https://github.com/example/event-landing" target="_blank" rel="noopener noreferrer">Mã
-                  nguồn</a>
-                <button type="button" class="btn btn-detail" data-project-id="project-3">Xem chi tiết</button>
-              </div>
-            </div>
-            <div class="project-detail-source" id="detail-project-3" hidden>
-              <p data-field="problem">Thông tin sự kiện đăng trên mạng xã hội dễ bị trôi, khiến sinh viên khó theo dõi
-                lịch trình chi tiết và quy trình đăng ký.</p>
-              <p data-field="features">Trình bày lịch trình theo dòng thời gian, danh sách diễn giả, câu hỏi thường gặp
-                và biểu mẫu đăng ký tham dự có kiểm tra dữ liệu đầu vào.</p>
-              <p data-field="contribution">Phụ trách cắt giao diện từ bản phác thảo của nhóm, đảm bảo hiển thị tốt trên
-                điện thoại và kiểm tra định dạng email/số điện thoại sinh viên.</p>
-              <p data-field="challenges">Cần thống nhất phong cách CSS giữa các thành viên trong nhóm để tránh xung đột
-                tên lớp. Nhóm đã giải quyết bằng quy ước đặt tên lớp rõ ràng theo từng khu vực.</p>
-              <p data-field="lessons">Rèn luyện kỹ năng phối hợp làm việc nhóm với Git và quy chuẩn hóa mã nguồn chung.
-              </p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="hoc-van-kinh-nghiem" class="timeline-section">
-      <div class="container">
-        <h2 class="section-title">Học vấn, kinh nghiệm và hoạt động</h2>
-
-        <div class="timeline-list">
-          <article class="timeline-item">
-            <span class="timeline-date">2026 — Hiện tại</span>
-            <h3>Thực hiện Đồ án Thiết kế Web &amp; Lập trình Frontend</h3>
-            <p class="timeline-org">Khoa Công nghệ thông tin</p>
-            <p>Xây dựng hoàn chỉnh website portfolio cá nhân bằng HTML5, CSS3 và JavaScript thuần; rèn luyện tư duy tổ
-              chức bố cục chuẩn ngữ nghĩa và tối ưu trải nghiệm người dùng.</p>
-          </article>
-
-          <article class="timeline-item">
-            <span class="timeline-date">2025 — 2026</span>
-            <h3>Thành viên Câu lạc bộ Tin học / Lập trình</h3>
-            <p class="timeline-org">Câu lạc bộ Học thuật Sinh viên</p>
-            <p>Tham gia các buổi sinh hoạt chuyên đề về lập trình web cơ bản, thuật toán và hỗ trợ các bạn sinh viên
-              khóa dưới làm quen với HTML/CSS.</p>
-          </article>
-
-          <article class="timeline-item">
-            <span class="timeline-date">2024 — 2028</span>
-            <h3>Sinh viên ngành Công nghệ thông tin</h3>
-            <p class="timeline-org">Trường Đại học Công nghệ Thông tin (Ví dụ)</p>
-            <p>Hoàn thành các học phần nền tảng gồm Nhập môn Lập trình, Cấu trúc dữ liệu &amp; Giải thuật, Cơ sở dữ liệu
-              và Mạng máy tính.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="lien-he" class="contact-section">
-      <div class="container">
-        <h2 class="section-title">Liên hệ</h2>
-
-        <div class="contact-grid">
-          <div class="contact-info">
-            <p>Nếu bạn có trao đổi về học tập, dự án hoặc cơ hội thực tập, vui lòng liên hệ trực tiếp qua email hoặc
-              biểu mẫu bên cạnh.</p>
-            <ul class="contact-links">
-              <li>
-                <strong>Email:</strong>
-                <a href="mailto:example@email.com">example@email.com</a>
-              </li>
-              <li>
-                <strong>GitHub:</strong>
-                <a href="https://github.com/example" target="_blank" rel="noopener noreferrer">github.com/example</a>
-              </li>
-              <li>
-                <strong>LinkedIn:</strong>
-                <a href="https://linkedin.com/in/example" target="_blank"
-                  rel="noopener noreferrer">linkedin.com/in/example</a>
-              </li>
-            </ul>
-          </div>
-
-          <form id="contact-form" class="contact-form" novalidate>
-            <div class="form-group">
-              <label for="full-name">Họ tên</label>
-              <input type="text" id="full-name" name="fullName" required>
-              <span class="error-message" id="full-name-error" aria-live="polite"></span>
-            </div>
-
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" required>
-              <span class="error-message" id="email-error" aria-live="polite"></span>
-            </div>
-
-            <div class="form-group">
-              <label for="subject">Chủ đề</label>
-              <input type="text" id="subject" name="subject" required>
-              <span class="error-message" id="subject-error" aria-live="polite"></span>
-            </div>
-
-            <div class="form-group">
-              <label for="message">Nội dung</label>
-              <textarea id="message" name="message" rows="5" required></textarea>
-              <span class="error-message" id="message-error" aria-live="polite"></span>
-            </div>
-
-            <button type="submit" class="btn btn-primary">Gửi thông tin</button>
-            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-info">
-        <p>&copy; 2026 Nguyễn Văn A. Bảo lưu mọi quyền.</p>
-        <p class="footer-credits">
-          Nguồn tài nguyên sử dụng: Biểu tượng từ <a href="https://fontawesome.com" target="_blank"
-            rel="noopener noreferrer">Font Awesome</a>, hình ảnh minh họa tự chuẩn bị.
-        </p>
-      </div>
-
-      <div class="footer-links">
-        <a href="https://github.com/example" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://linkedin.com/in/example" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <button type="button" id="back-to-top" class="btn btn-outline">Về đầu trang</button>
-      </div>
-    </div>
-  </footer>
-
-  <dialog id="project-modal" class="project-modal" aria-labelledby="modal-title">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h3 id="modal-title">Chi tiết dự án</h3>
-        <button type="button" id="modal-close" class="btn btn-outline"
-          aria-label="Đóng hộp thoại chi tiết dự án">Đóng</button>
-      </div>
-      <div class="modal-body">
-        <h4>Bài toán cần giải quyết</h4>
-        <p id="modal-problem"></p>
-
-        <h4>Các chức năng chính</h4>
-        <p id="modal-features"></p>
-
-        <h4>Đóng góp cá nhân</h4>
-        <p id="modal-contribution"></p>
-
-        <h4>Khó khăn và cách xử lý</h4>
-        <p id="modal-challenges"></p>
-
-        <h4>Kết quả hoặc bài học rút ra</h4>
-        <p id="modal-lessons"></p>
-      </div>
-    </div>
-  </dialog>
-
-  <script src="DeTaiCuoiKy_test.js"></script>
+    <script src="DeTaiCuoiKy_FINAL_2.js"></script>
 </body>
 
 </html>
