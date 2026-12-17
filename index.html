@@ -209,100 +209,135 @@
 
                 <div class="projects-grid">
                     <article class="project-card">
-                        <img src="" alt="Ảnh minh họa dự án Website Portfolio cá nhân" width="400" height="240">
+                        <img src="img/duan1.png" alt="Ảnh minh họa dự án 1" width="400" height="240">
 
                         <div class="project-body">
                             <span class="project-category">Website</span>
-                            <h3>Website Portfolio cá nhân</h3>
-                            <p class="project-goal">test 1</p>
-                            <p class="project-tech">test 1</p>
-                            <p class="project-role">test 1</p>
+                            <h3>Trang Blog Góc du lịch</h3>
+                            <p class="project-goal">Xây dựng trang blog du lịch 2 cột, thực hành kỹ thuật dàn trang
+                                Float/Clearfix và bố trí ảnh bao quanh văn bản.</p>
+                            <p class="project-tech">HTML5, CSS3 (Float, Clearfix)</p>
+                            <p class="project-role">Cá nhân thực hiện toàn bộ</p>
 
                             <div class="project-links">
-                                <a href="https://github.com/Alxer123" target="_blank" rel="noopener noreferrer">Mã
-                                    nguồn</a>
+                                <a href="projects/blog-du-lich/bai1.html" target="_blank" rel="noopener noreferrer">Demo</a>
                                 <button type="button" class="btn btn-detail" data-project-id="project-1">Xem chi
                                     tiết</button>
                             </div>
                         </div>
 
                         <div class="project-detail-source" id="detail-project-1" hidden>
-                            <p data-field="problem">Cần một trang web tập trung để giới thiệu thông tin cá nhân, kỹ năng
-                                chuyên môn và tổng hợp các dự án học tập trực quan trên nhiều thiết bị.</p>
-                            <p data-field="features">Điều hướng mượt theo khu vực, menu thu gọn trên điện thoại, bộ lọc
-                                dự án theo nhóm, hộp thoại xem chi tiết dự án, chuyển giao diện sáng/tối và kiểm tra hợp
-                                lệ biểu mẫu liên hệ.</p>
-                            <p data-field="contribution">Tự thiết kế bố cục khung dây, viết toàn bộ mã HTML chuẩn ngữ
-                                nghĩa, xây dựng CSS Responsive và lập trình các tương tác bằng JavaScript thuần.</p>
-                            <p data-field="challenges">Đảm bảo thanh điều hướng cố định không che mất tiêu đề các mục
-                                khi cuộn trang và giữ bố cục ổn định từ màn hình điện thoại đến máy tính; đã xử lý bằng
-                                scroll-margin-top kết hợp Flexbox và CSS Grid.</p>
-                            <p data-field="lessons">Nắm vững cách tổ chức mã nguồn tách biệt HTML - CSS - JS không phụ
-                                thuộc thư viện ngoài và hiểu rõ cơ chế thao tác DOM.</p>
+                            <p data-field="problem">Cần trình bày một bài viết blog du lịch dạng tin tức kết hợp giữa
+                                nội dung chính (ảnh minh họa, văn bản bao quanh, lịch trình gợi ý, hộp điểm nhấn) và
+                                thanh bên (sidebar) chứa các liên kết liên quan trong một khung cố định gọn gàng.</p>
+
+                            <p data-field="features">Bố cục 2 cột rõ ràng gồm phần nội dung chính (65%) và thanh bên
+                                "Tin liên quan" (30%), ảnh bài viết đặt lệch trái để chữ tự động chạy bao quanh bên
+                                phải, danh sách lịch trình có thứ tự (buổi sáng – trưa – chiều) và hộp ghi chú nổi bật
+                                (.highlight-box).</p>
+
+                            <p data-field="contribution">Cá nhân tự xây dựng toàn bộ cấu trúc HTML ngữ nghĩa (header,
+                                main, aside, footer), định dạng CSS với bảng màu xanh rêu – vàng nhạt và triển khai kỹ
+                                thuật dàn trang bằng float/clear.</p>
+
+                            <p data-field="challenges">Khi dùng float cho hai cột nội dung và ảnh minh họa, khung chứa
+                                cha dễ bị sụp chiều cao và mục "Lịch trình gợi ý" có nguy cơ bị đẩy lệch lên cạnh ảnh
+                                nếu đoạn giới thiệu quá ngắn. Đã khắc phục bằng lớp .clearfix::after (display: table;
+                                clear: both;) trên .content-wrapper, thêm clear: left cho .schedule-title và clear: both
+                                cho .site-footer.</p>
+
+                            <p data-field="lessons">Nắm vững cơ chế dòng chảy tài liệu (document flow), cách kiểm soát
+                                float, clear và clearfix truyền thống trước khi chuyển sang Flexbox/Grid; đồng thời rút
+                                ra hạn chế là khung .container đang cố định 960px chưa tương thích màn hình di động.</p>
                         </div>
                     </article>
 
                     <article class="project-card">
-                        <img src="" alt="Ảnh minh họa dự án Website Quản lý thư viện" width="400" height="240">
+                        <img src="img/duan2.png" alt="Ảnh minh họa dự án 2" width="400" height="240">
 
                         <div class="project-body">
                             <span class="project-category">Website</span>
-                            <h3>Website Quản lý thư viện</h3>
-                            <p class="project-goal">test 2</p>
-                            <p class="project-tech">test 2</p>
-                            <p class="project-role">test 2</p>
+                            <h3>Website trưng bày sản phẩm forma®</h3>
+                            <p class="project-goal">Xây dựng trang trưng bày phụ kiện góc làm việc tối giản, thực hành
+                                chia lưới sản phẩm bằng Flexbox và định vị nhãn nổi bằng Position.</p>
+                            <p class="project-tech">HTML5, CSS3 (Flexbox, Position)</p>
+                            <p class="project-role">Cá nhân thực hiện toàn bộ</p>
 
                             <div class="project-links">
-                                <a href="https://github.com/Alxer123" target="_blank" rel="noopener noreferrer">Mã
-                                    nguồn</a>
+                                <a href="projects/forma/08-Duc-CSS-BT4.html" target="_blank" rel="noopener noreferrer">Demo</a>
                                 <button type="button" class="btn btn-detail" data-project-id="project-2">Xem chi
                                     tiết</button>
                             </div>
                         </div>
 
                         <div class="project-detail-source" id="detail-project-2" hidden>
-                            <p data-field="problem">Việc tra cứu đầu sách và theo dõi phiếu mượn trả thủ công gây mất
-                                thời gian và dễ sai sót thông tin.</p>
-                            <p data-field="features">Tìm kiếm và lọc sách theo tên, tác giả, thể loại; quản lý thông tin
-                                độc giả và theo dõi lịch sử mượn trả.</p>
-                            <p data-field="contribution">Xây dựng giao diện tra cứu phía người dùng và thiết kế cấu trúc
-                                cơ sở dữ liệu quan hệ.</p>
-                            <p data-field="challenges">Truy vấn tìm kiếm kết hợp nhiều điều kiện dễ bị chậm; đã chuẩn
-                                hóa bảng dữ liệu và tối ưu câu lệnh SQL.</p>
-                            <p data-field="lessons">Hiểu rõ quy trình phân tích bài toán thực tế, chuẩn hóa cơ sở dữ
-                                liệu và tổ chức luồng dữ liệu cho ứng dụng web.</p>
+                            <p data-field="problem">Xây dựng trang trưng bày thiết bị và phụ kiện góc làm việc theo
+                                phong cách tối giản, đòi hỏi phân cấp thị giác rõ ràng (khu vực Hero giới thiệu kèm chỉ
+                                số 01 — 06 và lưới 6 thẻ sản phẩm) cùng bố cục gọn gàng, đều hàng.</p>
+
+                            <p data-field="features">Thanh điều hướng kèm nút giỏ hàng dạng viên thuốc (giao diện tĩnh
+                                hiển thị số lượng 0), phần Hero 2 cột làm nổi bật thông điệp thương hiệu, danh sách 6
+                                thẻ sản phẩm có nhãn nổi (ĐƯỢC YÊU THÍCH), số thứ tự (01–06), giá tiền và nút Mua ngay
+                                ↗.</p>
+
+                            <p data-field="contribution">Cá nhân trực tiếp cắt giao diện hoàn chỉnh bằng HTML5 và CSS3,
+                                tự chọn bảng màu trung tính (#f7f6f2, #28423b), dựng toàn bộ lưới thẻ bằng Flexbox và
+                                định vị các thành phần chồng lớp trên ảnh sản phẩm.</p>
+
+                            <p data-field="challenges">Khi chia 3 cột bằng Flexbox kết hợp gap: 20px, thẻ dễ bị rớt dòng
+                                và vùng giá tiền – nút mua dễ lệch hàng nếu mô tả khác độ dài. Đã xử lý bằng công thức
+                                width: calc(33.333% - 13.34px), dùng flex-direction: column; flex-grow: 1; cho
+                                .product-info kèm margin-top: auto; trên .product-action, và kết hợp position:
+                                relative/absolute để gắn .badge cùng .product-num lên góc khung ảnh.</p>
+
+                            <p data-field="lessons">Thành thạo cách chia cột đa dòng linh hoạt bằng Flexbox, kỹ thuật
+                                object-fit: cover giữ tỉ lệ ảnh, mẹo margin-top: auto căn thẳng đáy thẻ card và tư duy
+                                thiết kế giao diện bán hàng tinh giản (bước tiếp theo có thể bổ sung Media Queries và
+                                JavaScript để nút giỏ hàng hoạt động thật).</p>
                         </div>
                     </article>
 
                     <article class="project-card">
-                        <img src="" alt="Ảnh minh họa ứng dụng Quản lý chi tiêu" width="400" height="240">
+                        <img src="img/duan3.png" alt="Ảnh minh họa ứng dụng Quản lý chi tiêu" width="400" height="240">
 
                         <div class="project-body">
-                            <span class="project-category">Application</span>
-                            <h3>Ứng dụng Quản lý chi tiêu</h3>
-                            <p class="project-goal">test 3</p>
-                            <p class="project-tech">test 3</p>
-                            <p class="project-role">test 3</p>
+                            <span class="project-category">Website</span>
+                            <h3>Website danh sách sản phẩm My Shop (Responsive)</h3>
+                            <p class="project-goal">Xây dựng trang danh mục sản phẩm công nghệ chuẩn Responsive
+                                (Mobile-first) bằng CSS Grid, tự đổi từ 1 đến 3 cột theo kích thước màn hình.</p>
+                            <p class="project-tech">HTML5, CSS3 (CSS Grid, Media Queries)</p>
+                            <p class="project-role">Cá nhân thực hiện toàn bộ</p>
 
                             <div class="project-links">
-                                <a href="https://github.com/Alxer123" target="_blank" rel="noopener noreferrer">Mã
-                                    nguồn</a>
+                                <a href="projects/my-shop/08-Duc-CSS-BT7.html" target="_blank" rel="noopener noreferrer">Demo</a>
                                 <button type="button" class="btn btn-detail" data-project-id="project-3">Xem chi
                                     tiết</button>
                             </div>
                         </div>
 
                         <div class="project-detail-source" id="detail-project-3" hidden>
-                            <p data-field="problem">Sinh viên khó kiểm soát các khoản chi tiêu nhỏ lẻ hằng ngày dẫn đến
-                                vượt ngân sách dự kiến cuối tháng.</p>
-                            <p data-field="features">Thêm, sửa, xóa và phân loại các khoản thu chi theo danh mục; thống
-                                kê tổng thu, tổng chi và số dư còn lại theo tháng.</p>
-                            <p data-field="contribution">Phân tích yêu cầu, tổ chức các lớp đối tượng quản lý giao dịch
-                                và xử lý lưu trữ tệp tin cục bộ.</p>
-                            <p data-field="challenges">Dữ liệu dễ bị lỗi định dạng khi nhập sai kiểu dữ liệu; đã bổ sung
-                                hàm kiểm tra đầu vào trước khi lưu.</p>
-                            <p data-field="lessons">Rèn luyện tư duy lập trình hướng đối tượng (OOP), quản lý bộ nhớ và
-                                kỹ năng bắt lỗi đầu vào trong C++.</p>
+                            <p data-field="problem">Tạo một trang danh mục sản phẩm công nghệ có thể hiển thị liền mạch
+                                và tự điều chỉnh số cột, cỡ chữ lẫn thanh điều hướng từ điện thoại nhỏ lên máy tính bảng
+                                và màn hình máy tính để bàn.</p>
+
+                            <p data-field="features">Thanh header tự chuyển đổi từ xếp dọc (mobile) sang xếp ngang
+                                (tablet/desktop), liên kết neo cuộn xuống #SanPham, lưới 6 sản phẩm công nghệ tự động
+                                biến đổi từ 1 → 2 → 3 cột theo kích thước màn hình và hiệu ứng nổi thẻ khi rê chuột.</p>
+
+                            <p data-field="contribution">Cá nhân thiết kế toàn bộ cấu trúc HTML sử dụng thẻ
+                                &lt;article&gt; cho từng sản phẩm độc lập, lập trình CSS theo hướng Mobile-first với CSS
+                                Grid và hoàn thiện hiệu ứng tương tác hover.</p>
+
+                            <p data-field="challenges">Đảm bảo bố cục, ảnh sản phẩm và cỡ chữ hiển thị cân đối ở nhiều
+                                độ phân giải mà không bị tràn ngang hay méo ảnh. Đã áp dụng tư duy Mobile-first
+                                (grid-template-columns: 1fr mặc định), mở rộng bằng @media (min-width: 768px) (2 cột,
+                                chữ 14px) và @media (min-width: 1024px) (3 cột, chữ 16px), đồng thời đặt width: 100%;
+                                height: auto; trên .product-card img.</p>
+
+                            <p data-field="lessons">Hiểu rõ sức mạnh của CSS Grid khi xây dựng danh sách thẻ responsive,
+                                nắm được cách viết Media Queries theo chuẩn Mobile-first (min-width) gọn gàng hơn so với
+                                cách viết ngược, và biết dùng transition (transform: translateY(-5px), đổi màu viền
+                                trong 300ms) để tăng độ phản hồi khi người dùng thao tác.</p>
                         </div>
                     </article>
                 </div>

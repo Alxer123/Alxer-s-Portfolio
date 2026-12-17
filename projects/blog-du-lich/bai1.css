@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 960px;
+    margin: 20px auto;
+    background-color: #fff;
+    border: 1px solid #ccc;
+}
+
+.site-header {
+    background-color: #184c3d;
+    color: #fff;
+    padding: 25px 30px;
+}
+
+.site-header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.site-header p {
+    font-size: 15px;
+}
+
+.content-wrapper {
+    padding: 30px;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.main-content {
+    float: left;
+    width: 65%;
+}
+
+.sidebar {
+    float: right;
+    width: 30%;
+    background-color: #f2f6f5;
+    border: 1px solid #dbe4de;
+    border-radius: 8px;
+    padding: 25px 20px;
+}
+
+.main-content h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.schedule-title {
+    clear: left;
+    margin-top: 30px;
+}
+
+.main-content h3 {
+    font-size: 18px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.article-image {
+    float: left;
+    width: 180px;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+.main-content p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.schedule-list {
+    margin-left: 20px;
+    margin-bottom: 25px;
+}
+
+.schedule-list li {
+    margin-bottom: 12px;
+}
+
+.highlight-box {
+    background-color: #fff7e8;
+    border-left: 4px solid #ba923f;
+    padding: 15px 20px;
+    margin-bottom: 25px;
+    color: #444;
+}
+
+.sidebar h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.sidebar-links {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+.sidebar-links li {
+    margin-bottom: 15px;
+}
+
+.sidebar-links li a {
+    color: #1e5641;
+    text-decoration: none;
+}
+
+.sidebar-links li a:hover {
+    text-decoration: underline;
+}
+
+.site-footer {
+    background-color: #184c3d;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    clear: both;
+}
